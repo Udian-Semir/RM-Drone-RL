@@ -1,0 +1,36 @@
+# Project-local Python and simulator environments
+.venv/
+.venv-*/
+.runtime/
+
+# Third-party source checkouts are pinned locally before becoming submodules.
+third_party/*
+!third_party/README.md
+
+# Training and simulation outputs
+runs/
+outputs/
+artifacts/
+checkpoints/
+wandb/
+
+# Python caches and native build products
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# Isaac/Omniverse caches and logs
+cache/
+logs/
+kit/logs/
+ov/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+

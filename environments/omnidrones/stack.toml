@@ -1,0 +1,34 @@
+[python]
+version = "3.10"
+interpreter = "/usr/bin/python3.10"
+venv = ".venv-omnidrones"
+
+[isaac_sim]
+version = "4.1.0.0"
+distribution = "isaacsim[all,extscache]"
+
+[isaac_lab]
+tag = "v1.1.0"
+commit = "454905bf08c374b6162e6c4c64a320aa6261fbe6"
+source = "https://github.com/isaac-sim/IsaacLab"
+archive_sha256 = "cb99fab72d87d1d812dae0e980f36804ac61f63115e336405df23991ab558c13"
+
+[omnidrones]
+version = "0.1.1"
+commit = "9ce7c2028b71be64d7e748c31f685cd3b54afe27"
+source = "https://github.com/btx0424/OmniDrones"
+archive_sha256 = "899f1433d8649d6e0ae0ee8cd2d0cd3bdc11eca90c9970029df31532bf8c0dba"
+
+[learning]
+torch = "2.2.2+cu118"
+torchvision = "0.17.2+cu118"
+torchrl = "0.3.1"
+tensordict = "0.3.2"
+algorithm = "ppo"
+
+[baseline]
+task = "Hover"
+num_envs = 64
+headless = true
+wandb_mode = "disabled"
+
